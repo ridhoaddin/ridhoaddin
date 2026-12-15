@@ -8,7 +8,7 @@
 
 ---
 
-### 🎯 About Me
+<h3 align="center">🎯 About Me</h3>
 
 <table>
   <tr>
@@ -76,7 +76,7 @@ const aldo = {
 
 ---
 
-### 📊 GitHub Analytics
+<h3 align="center">📊 GitHub Analytics</h3>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ridhoaddin&theme=tokyonight" width="100%" alt="Profile Details" />
@@ -94,7 +94,7 @@ const aldo = {
 
 ---
 
-### 🏆 GitHub Trophies
+<h3 align="center">GitHub Trophies</h3>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ridhoaddin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
