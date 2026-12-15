@@ -8,7 +8,9 @@
 
 ---
 
-<h3 align="center">🎯 About Me</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="32" height="32" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=A78BFA&center=true&vCenter=true&width=280&height=36&lines=About+Me;Who+is+Aldo%3F" alt="About Me" />
 
 <table>
   <tr>
@@ -49,7 +51,10 @@ const aldo = {
 
 ---
 
-<h3 align="center">📫 Connect With Me</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" alt="Globe" width="32" height="32" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=34D399&center=true&vCenter=true&width=300&height=36&lines=Connect+With+Me;Let's+Collaborate!" alt="Connect With Me" />
+</p>
 
 <p align="center">
   <a href="https://ridhoaddin.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
@@ -60,7 +65,10 @@ const aldo = {
 
 ---
 
-<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Tools/Hammer%20and%20Wrench.png" alt="Tech Stack" width="32" height="32" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=F472B6&center=true&vCenter=true&width=300&height=36&lines=Tech+Stack;Languages+%26+Tools" alt="Tech Stack" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react,nodejs,php,laravel,python,mysql,git,figma,vscode,netlify,sklearn&perline=8" alt="Tech Stack" />
@@ -76,7 +84,10 @@ const aldo = {
 
 ---
 
-<h3 align="center">📊 GitHub Analytics</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Analytics" width="32" height="32" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=60A5FA&center=true&vCenter=true&width=320&height=36&lines=GitHub+Analytics;Activity+%26+Stats" alt="GitHub Analytics" />
+</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ridhoaddin&theme=tokyonight" width="100%" alt="Profile Details" />
@@ -94,7 +105,10 @@ const aldo = {
 
 ---
 
-<h3 align="center">GitHub Trophies</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="32" height="32" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=FBBF24&center=true&vCenter=true&width=380&height=36&lines=GitHub+Achievements;Milestones+%26+Highlights" alt="GitHub Achievements" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ridhoaddin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
