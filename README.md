@@ -9,8 +9,8 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="32" height="32" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=A78BFA&center=true&vCenter=true&width=280&height=36&lines=About+Me;Who+is+Aldo%3F" alt="About Me" />
+</p>
 
 <table>
   <tr>
@@ -52,7 +52,6 @@ const aldo = {
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" alt="Globe" width="32" height="32" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=34D399&center=true&vCenter=true&width=300&height=36&lines=Connect+With+Me;Let's+Collaborate!" alt="Connect With Me" />
 </p>
 
@@ -66,7 +65,6 @@ const aldo = {
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Tools/Hammer%20and%20Wrench.png" alt="Tech Stack" width="32" height="32" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=F472B6&center=true&vCenter=true&width=300&height=36&lines=Tech+Stack;Languages+%26+Tools" alt="Tech Stack" />
 </p>
 
@@ -85,7 +83,6 @@ const aldo = {
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Analytics" width="32" height="32" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=60A5FA&center=true&vCenter=true&width=320&height=36&lines=GitHub+Analytics;Activity+%26+Stats" alt="GitHub Analytics" />
 </p>
 
@@ -106,7 +103,6 @@ const aldo = {
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" alt="Trophy" width="32" height="32" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1800&color=FBBF24&center=true&vCenter=true&width=380&height=36&lines=GitHub+Achievements;Milestones+%26+Highlights" alt="GitHub Achievements" />
 </p>
 
